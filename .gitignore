@@ -1,8 +1,8 @@
 /bin/
 /target/
-/settings
 /data
 /logs
 
 .project
 .classpath
+.settings
