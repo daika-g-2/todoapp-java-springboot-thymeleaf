@@ -1,0 +1,58 @@
+2025-08-29 11:35:11.122 [background-preinit] INFO  org.hibernate.validator.internal.util.Version:21 - HV000001: Hibernate Validator 8.0.2.Final
+2025-08-29 11:35:11.235 [restartedMain] INFO  jp.co.dk.todoapp.TodoappJavaSpringbootThymeleafApplication:53 - Starting TodoappJavaSpringbootThymeleafApplication using Java 21.0.7 with PID 20820 (C:\opt\eclipse\pleiades_2025-06\workspace\todoapp-java-springboot-thymeleaf\target\classes started by Owner in C:\opt\eclipse\pleiades_2025-06\workspace\todoapp-java-springboot-thymeleaf)
+2025-08-29 11:35:11.237 [restartedMain] DEBUG jp.co.dk.todoapp.TodoappJavaSpringbootThymeleafApplication:54 - Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-29 11:35:11.239 [restartedMain] INFO  jp.co.dk.todoapp.TodoappJavaSpringbootThymeleafApplication:652 - No active profile set, falling back to 1 default profile: "default"
+2025-08-29 11:35:11.380 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor:252 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-29 11:35:11.381 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor:252 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-29 11:35:13.995 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate:145 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-29 11:35:14.276 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate:213 - Finished Spring Data repository scanning in 235 ms. Found 2 JPA repository interfaces.
+2025-08-29 11:35:18.689 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer:111 - Tomcat initialized with port 8080 (http)
+2025-08-29 11:35:18.755 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol:168 - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-29 11:35:18.763 [restartedMain] INFO  org.apache.catalina.core.StandardService:168 - Starting service [Tomcat]
+2025-08-29 11:35:18.765 [restartedMain] INFO  org.apache.catalina.core.StandardEngine:168 - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-29 11:35:19.020 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]:168 - Initializing Spring embedded WebApplicationContext
+2025-08-29 11:35:19.025 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext:301 - Root WebApplicationContext: initialization completed in 7639 ms
+2025-08-29 11:35:20.117 [restartedMain] INFO  org.hibernate.jpa.internal.util.LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-29 11:35:20.401 [restartedMain] INFO  org.hibernate.Version:44 - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-29 11:35:20.600 [restartedMain] INFO  org.hibernate.cache.internal.RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-08-29 11:35:21.844 [restartedMain] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo:87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-29 11:35:21.907 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-08-29 11:35:22.450 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool:580 - HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/db user=SA
+2025-08-29 11:35:22.455 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-08-29 11:35:22.507 [restartedMain] WARN  org.hibernate.orm.deprecation:153 - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-29 11:35:22.555 [restartedMain] INFO  org.hibernate.orm.connections.pooling:163 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-29 11:35:24.774 [restartedMain] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-29 11:35:24.873 [restartedMain] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean:447 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29 11:35:27.499 [restartedMain] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration:258 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-29 11:35:29.970 [restartedMain] INFO  org.springframework.boot.autoconfigure.h2.H2ConsoleAutoConfiguration:133 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:./data/db'
+2025-08-29 11:35:30.603 [restartedMain] INFO  org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer:59 - LiveReload server is running on port 35729
+2025-08-29 11:35:30.699 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol:168 - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-29 11:35:30.808 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer:243 - Tomcat started on port 8080 (http) with context path '/'
+2025-08-29 11:35:30.835 [restartedMain] INFO  jp.co.dk.todoapp.TodoappJavaSpringbootThymeleafApplication:59 - Started TodoappJavaSpringbootThymeleafApplication in 20.733 seconds (process running for 25.248)
+2025-08-29 11:35:30.847 [restartedMain] INFO  jp.co.dk.todoapp.TodoappJavaSpringbootThymeleafApplication:16 - アプリ起動 v0.0.0
+2025-08-29 11:36:13.382 [http-nio-8080-exec-6] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]:168 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-29 11:36:13.383 [http-nio-8080-exec-6] INFO  org.springframework.web.servlet.DispatcherServlet:532 - Initializing Servlet 'dispatcherServlet'
+2025-08-29 11:36:13.388 [http-nio-8080-exec-6] INFO  org.springframework.web.servlet.DispatcherServlet:554 - Completed initialization in 4 ms
+2025-08-29 11:37:44.154 [http-nio-8080-exec-10] INFO  jp.co.dk.todoapp.LoggingAspect:23 - ■TodoAppController#top args:[]
+2025-08-29 11:37:44.154 [http-nio-8080-exec-10] INFO  jp.co.dk.todoapp.LoggingAspect:27 - ■TodoAppController#top result:redirect:/list
+2025-08-29 11:37:44.209 [http-nio-8080-exec-4] INFO  jp.co.dk.todoapp.LoggingAspect:23 - ■TodoAppController#list args:[]
+2025-08-29 11:37:44.465 [http-nio-8080-exec-4] DEBUG jp.co.dk.todoapp.domain.service.TodoSerivce:38 - Repository#findAll()の結果:[14]
+2025-08-29 11:37:44.476 [http-nio-8080-exec-4] INFO  jp.co.dk.todoapp.LoggingAspect:40 - ■■PersonService#getAllPerson args:[]
+2025-08-29 11:37:44.513 [http-nio-8080-exec-4] INFO  jp.co.dk.todoapp.LoggingAspect:44 - ■■PersonService#getAllPerson result:Persons(list=[Person(id=PersonId(value=1), name=PersonName(value=担当 一郎)), Person(id=PersonId(value=2), name=PersonName(value=担当 二郎)), Person(id=PersonId(value=3), name=PersonName(value=担当 三郎)), Person(id=PersonId(value=4), name=PersonName(value=担当 四郎)), Person(id=PersonId(value=999), name=PersonName(value=システム 管理者))])
+2025-08-29 11:37:44.519 [http-nio-8080-exec-4] DEBUG jp.co.dk.todoapp.web.TodoAppController:50 - personMap:{1=担当 一郎, 2=担当 二郎, 3=担当 三郎, 4=担当 四郎, 999=システム 管理者}
+2025-08-29 11:37:44.520 [http-nio-8080-exec-4] INFO  jp.co.dk.todoapp.LoggingAspect:27 - ■TodoAppController#list result:ModelAndView [view="list"; model={todoList=[TodoViewModel(todoId=1, dueDate=2025-09-02, task=タスク0001upd ×２, personId=999), TodoViewModel(todoId=2, dueDate=2025-09-03, task=タスク0002upd, personId=4), TodoViewModel(todoId=3, dueDate=2025-09-03, task=タスク0003, personId=1), TodoViewModel(todoId=4, dueDate=2025-09-04, task=タスク0004, personId=1), TodoViewModel(todoId=5, dueDate=2025-09-05, task=タスク0005, personId=1), TodoViewModel(todoId=6, dueDate=2025-09-06, task=タスク0006, personId=1), TodoViewModel(todoId=7, dueDate=2025-09-07, task=タスク0007, personId=1), TodoViewModel(todoId=8, dueDate=2025-09-08, task=タスク0008, personId=1), TodoViewModel(todoId=9, dueDate=2025-09-09, task=タスク0009, personId=1), TodoViewModel(todoId=10, dueDate=2025-09-10, task=タスク0010, personId=1), TodoViewModel(todoId=11, dueDate=2025-09-11, task=タスク0011, personId=1), TodoViewModel(todoId=13, dueDate=2025-12-31, task=年内タスク, personId=999), TodoViewModel(todoId=14, dueDate=2025-09-30, task=ああああああああああいいいいいいいいいいううううううううううええええええええええおおおおおおおおおおああああああああああいいいいいいいいいいううううううううううええええええええええおおおおおおおおおお, personId=1), TodoViewModel(todoId=15, dueDate=2025-12-31, task=年内必須, personId=999)], personMap={1=担当 一郎, 2=担当 二郎, 3=担当 三郎, 4=担当 四郎, 999=システム 管理者}}]
+2025-08-29 12:13:01.488 [RMI TCP Connection(39)-127.0.0.1] INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin:159 - Application shutdown requested.
+2025-08-29 12:13:01.495 [RMI TCP Connection(39)-127.0.0.1] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown:54 - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-29 12:13:01.498 [tomcat-shutdown] INFO  org.apache.coyote.http11.Http11NioProtocol:168 - Pausing ProtocolHandler ["http-nio-8080"]
+2025-08-29 12:13:01.511 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown:76 - Graceful shutdown complete
+2025-08-29 12:13:01.512 [RMI TCP Connection(39)-127.0.0.1] INFO  org.apache.coyote.http11.Http11NioProtocol:168 - Stopping ProtocolHandler ["http-nio-8080"]
+2025-08-29 12:13:01.520 [RMI TCP Connection(39)-127.0.0.1] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean:660 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-29 12:13:01.527 [RMI TCP Connection(39)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-08-29 12:13:01.579 [RMI TCP Connection(39)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.

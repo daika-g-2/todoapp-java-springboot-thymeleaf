@@ -1,0 +1,1 @@
+package jp.co.dk.todoapp.domain.model.person;
